@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Checkout</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+    li {
+      margin-bottom: 0.5rem;
+      padding: 0.5rem;
+      border-bottom: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="color: #228B22;">Checkout Page</h1>
+  <!-- <p><marquee style="background-color:palevioletred;" behavior="" direction="">**Thank you for <strong> shopping with us!** </strong></marquee></p> -->
+<marquee style="background-color: #ffc107; padding: 1rem; border-radius: 10px; color: #000; font-weight: bold; font-size: 1.5rem;">
+  **Thank you for <strong>shopping with us!**</strong>
+</marquee>
+
+  <h2 style="color: #1e90ff;">Selected Items:</h2>
+  <ul id="items"></ul>
+
+  <p><strong>Total: $<span id="totalAmount">0</span></strong></p>
+
+  <script>
+    
+    const itemMap = {
+      item1: "Little Boys’ Collection",
+      item2: "Men’s Collection",
+      item3: "Little Girls’ Collection",
+      item4: "Women’s Collection",
+      item5: "Girls’ Collection",
+      item6: "Women’s Sare Collection"
+    };
+
+    // Parse URL parameters
+    const params = new URLSearchParams(window.location.search);
+    const itemsContainer = document.getElementById('items');
+    let total = 0;
+
+    for (const [key, value] of params.entries()) {
+      // Only process if itemMap has this key (i.e. an item)
+      if (itemMap[key]) {
+        const price = parseFloat(value);
+        total += price;
+
+        // Create list item showing name and price
+        const li = document.createElement('li');
+        li.textContent = `${itemMap[key]} - $${price.toFixed(2)}`;
+        itemsContainer.appendChild(li);
+      }
+    }
+
+    // Show total amount
+    document.getElementById('totalAmount').textContent = total.toFixed(2);
+
+    // If no items selected, show a message
+    if (total === 0) {
+      itemsContainer.innerHTML = "<li>No items selected.</li>";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Men’s Collection</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      margin: 0;
+      background: #fff;
+    }
+
+    h1 {
+      text-align: center;
+      color: blueviolet;
+      margin-bottom: 30px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 10px;
+    }
+
+    .product-gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 40px;
+    }
+
+    .product-item {
+      text-align: center;
+    }
+
+    .product-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .product-item img:hover {
+      transform: scale(1.1);
+      cursor: pointer;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-bottom: 20px;
+      padding: 8px 16px;
+      background: blueviolet;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .price-info {
+      margin-top: 10px;
+      font-size: 15px;
+      color: #444;
+    }
+
+    .strikethrough {
+      text-decoration: line-through;
+      color: #888;
+    }
+
+    .offer {
+      color: #d32f2f;
+      font-weight: bold;
+    }
+
+    .final-price {
+      color: #2e7d32;
+      font-weight: bold;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back-btn">← Back to Home</a>
+    <h1>Men’s Collection</h1>
+
+    <div class="product-gallery">
+
+      <!-- Outfit 1 -->
+      <div class="product-item">
+        <img src="https://assets2.andaazfashion.com/media/catalog/product/b/l/black-silk-straight-cut-men-sherwani-mstv01980-1.jpg" alt="Men's Outfit 1" />
+        <div class="price-info">
+          <p>MRP: <span class="strikethrough">₹2999</span></p>
+          <p class="offer">40% OFF</p>
+          <p class="final-price">Buy Now: ₹1799</p>
+        </div>
+      </div>
+
+      <!-- Outfit 2 -->
+      <div class="product-item">
+        <img src="https://medias.utsavfashion.com/media/catalog/product/cache/1/small_image/295x/040ec09b1e35df139433887a97daa66f/w/o/woven-art-silk-jacquard-sherwani-in-navy-blue-and-maroon-and-navy-blue-v1-muy1659.jpg" alt="Men's Outfit 2" />
+        <div class="price-info">
+          <p>MRP: <span class="strikethrough">₹3499</span></p>
+          <p class="offer">30% OFF</p>
+          <p class="final-price">Buy Now: ₹2449</p>
+        </div>
+      </div>
+
+      <!-- Outfit 3 -->
+      <div class="product-item">
+        <img src="https://assets2.andaazfashion.com/media/catalog/product/s/i/silk-black-sequins-embroidered-jacket-style-mens-kurta-pajama-mkpa06332-1.jpg" alt="Men's Outfit 3" />
+        <div class="price-info">
+          <p>MRP: <span class="strikethrough">₹2599</span></p>
+          <p class="offer">35% OFF</p>
+          <p class="final-price">Buy Now: ₹1689</p>
+        </div>
+      </div>
+
+      <!-- Outfit 4 -->
+      <div class="product-item">
+        <img src="https://najibmaya.pk/cdn/shop/files/DSC_0160_1024x1024.jpg?v=1698848766" alt="Men's Outfit 4" />
+        <div class="price-info">
+          <p>MRP: <span class="strikethrough">₹1999</span></p>
+          <p class="offer">25% OFF</p>
+          <p class="final-price">Buy Now: ₹1499</p>
+        </div>
+      </div>
+
+      <!-- Outfit 5 -->
+      <div class="product-item">
+        <img src="https://cdn.sareeka.com/image/cache/data2025/wine-rayon-indo-western-with-embroidered-and-sequins-work-for-men-318847-1000x1375.jpg" alt="Men's Outfit 5" />
+        <div class="price-info">
+          <p>MRP: <span class="strikethrough">₹2899</span></p>
+          <p class="offer">50% OFF</p>
+          <p class="final-price">Buy Now: ₹1449</p>
+        </div>
+      </div>
+
+      <!-- Outfit 6 -->
+      <div class="product-item">
+        <img src="https://image.suratwholesaleshop.com/data/2023y/March/39397/Wedding-Wear-White-Embroidery-Work-Georgette-Banarasi-Dhupion-Mens-Indo-Western-1553.jpg" alt="Men's Outfit 6" />
+        <div class="price-info">
+          <p>MRP: <span class="strikethrough">₹2399</span></p>
+          <p class="offer">20% OFF</p>
+          <p class="final-price">Buy Now: ₹1919</p>
+        </div>
+      </div>
+
+      <!-- Outfit 7 -->
+      <div class="product-item">
+        <img src="https://cdn.sareesaga.com/image/cache/data18/khaki-and-white-color-kurta-payjama-with-jacket-235156-1000x1375.jpg" alt="Men's Outfit 7" />
+        <div class="price-info">
+          <p>MRP: <span class="strikethrough">₹1799</span></p>
+          <p class="offer">15% OFF</p>
+          <p class="final-price">Buy Now: ₹1529</p>
+        </div>
+      </div>
+
+      <!-- Outfit 8 -->
+      <div class="product-item">
+        <img src="https://i.pinimg.com/564x/4d/fd/1d/4dfd1d780f76f318887d64d8ca9f6781.jpg" alt="Men's Outfit 8" />
+        <div class="price-info">
+          <p>MRP: <span class="strikethrough">₹2199</span></p>
+          <p class="offer">45% OFF</p>
+          <p class="final-price">Buy Now: ₹1209</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
